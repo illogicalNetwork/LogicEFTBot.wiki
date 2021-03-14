@@ -5,7 +5,7 @@
 - Easy to add, 99% uptime, and multi-platform!
 
 - It's recommended to either `/mod` or `/vip` the bot to prevent it from getting timed out while posting links to the EFT Wiki.
-- Login to our dashboard [to view your stats and add the bot to your Discord server!](https://eft.bot/#about)!
+- [Login to our dashboard to view your stats and add the bot to your Discord server!](https://eft.bot/#about)!
 
 ## Help Wanted
 
